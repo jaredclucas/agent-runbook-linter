@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-runbook-linter"
+version = "0.1.0"
+description = "Lint agent instruction files for unsafe rules, contradictions, and credential leaks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Jared Lucas"}]
+
+[project.scripts]
+agent-runbook-linter = "agent_runbook_linter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
